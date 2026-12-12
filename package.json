@@ -2,6 +2,9 @@
   "name": "cf-email-api",
   "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=22.19.0"
+  },
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",

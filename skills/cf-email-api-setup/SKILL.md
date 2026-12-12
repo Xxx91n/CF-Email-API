@@ -3,7 +3,7 @@ name: cf-email-api-setup
 description: "Use when setting up, deploying, or configuring the CF Email API project — a Cloudflare Workers-based email verification code API. Triggers on: deploy CF Email API, setup email verification, configure Cloudflare Workers, create KV namespace, setup Email Routing, configure whitelist/blacklist filter, update wrangler.toml, install dependencies, or troubleshoot deployment issues."
 compatibility:
   - OS: macOS, Linux, Windows
-  - Node.js: ">=18"
+  - Node.js: ">=22.19"
   - Wrangler: ">=4"
   - Cloudflare Account with Email Routing enabled
 allowed-tools:
